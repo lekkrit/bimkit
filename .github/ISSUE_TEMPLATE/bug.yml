@@ -1,0 +1,49 @@
+name: Ошибка
+description: Что-то не работает или работает не так
+title: "Ошибка: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Страница открыта для всех. Проекты и файлы заказчиков сюда не прикладывайте.
+  - type: textarea
+    id: what
+    attributes:
+      label: Что случилось
+      description: Что вы сделали, что ожидали увидеть и что вышло.
+      placeholder: Выделил воздуховод, нажал «Подбор сечений», затем «Заменить». Ждал новые сечения, а они остались прежними.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия MazzaBIM
+      description: Вкладка MazzaBIM в Revit, кнопка «О программе». Не удалось установить — номер написан в шапке установщика.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: revit
+    attributes:
+      label: Версия Revit
+      options:
+        - Revit 2024
+        - Revit 2025
+        - Revit 2026
+        - Revit 2027
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 10
+        - Windows 11
+  - type: textarea
+    id: files
+    attributes:
+      label: Снимок экрана и журнал
+      description: >-
+        Перетащите файлы сюда. В журнале есть имена проектов и пути к папкам: откройте файл и замените их, прежде чем прикладывать.
+        Где журнал: в окне «О программе» нажмите «Открыть папку журнала», а если не удалось установить — «Открыть журнал установки» на экране с ошибкой.

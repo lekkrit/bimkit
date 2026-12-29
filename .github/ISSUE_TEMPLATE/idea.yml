@@ -1,0 +1,37 @@
+name: Предложение
+description: Чего не хватает или что сделать удобнее
+title: "Предложение: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Какую задачу вы решаете
+      description: Что сейчас делаете руками и сколько это занимает.
+      placeholder: На каждом листе вручную выравниваю планы этажей. На комплект из 40 листов уходит час.
+    validations:
+      required: true
+  - type: textarea
+    id: wish
+    attributes:
+      label: Как это могло бы работать
+      description: Опишите словами. Снимок или набросок поможет.
+  - type: dropdown
+    id: panel
+    attributes:
+      label: К какой панели относится
+      options:
+        - MazzaBIM
+        - Воздуховоды
+        - Трубы
+        - Проверка
+        - Расчёты
+        - Мебель
+        - Оформление
+        - Виды и листы
+        - Визуализация
+        - Семейства
+        - Связи
+        - Excel
+        - Сервис
+        - Новая функция
