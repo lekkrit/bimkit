@@ -9,7 +9,7 @@
 
 <p align="center">
 <a href="https://github.com/lekkrit/mazzabim/releases/latest/download/MazzaBIM-Setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="img/download-dark.svg"><img src="img/download-light.svg" width="196" height="52" alt="Скачать MazzaBIM"></picture></a>
-<a href="https://github.com/lekkrit/mazzabim/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="img/version-dark.svg"><img src="img/version-light.svg" width="122" height="52" alt="Версия 1.0.0, Revit 2024–2027"></picture></a>
+<a href="https://github.com/lekkrit/mazzabim/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="img/version-dark.svg"><img src="img/version-light.svg" width="122" height="52" alt="Версия 1.1.0, Revit 2024–2027"></picture></a>
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/icons/plenum-dark.svg"><img src="img/icons/plenum-light.svg" width="48" height="48" align="right" alt=""></picture>**Камера статического давления**<br>
-Собирает пленум с врезками или адаптер под решётку — семейством с параметрами ADSK.
+Пленум с врезками или адаптер под решётку из проекта — семейством с параметрами ADSK.
 
 <p align="center">
 <a href="img/plenum-light.png?raw=true"><picture><source media="(prefers-color-scheme: dark) and (min-width: 481px)" srcset="img/plenum-dark.png"><source media="(prefers-color-scheme: dark)" srcset="img/plenum-phone-dark.png"><source media="(min-width: 481px)" srcset="img/plenum-light.png"><source media="(max-width: 480px)" srcset="img/plenum-phone-light.png"><img src="img/plenum-light.png" width="838" alt="«Камера статического давления»: короб с тремя врезками в 3D, чертёж грани, диаметры и скорости"></picture></a>
@@ -262,6 +262,7 @@
 ## Обновления
 
 Значок MazzaBIM у часов сам находит новую версию, проверяет, что файл не подменили, и ставит её, когда Revit закрыт.
+Новая версия не понравилась — щёлкните по значку правой кнопкой и выберите «История версий»: прошлую можно вернуть.
 
 Что изменилось, написано на [странице выпусков](https://github.com/lekkrit/mazzabim/releases).
 

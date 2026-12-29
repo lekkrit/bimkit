@@ -19,7 +19,7 @@ body:
     attributes:
       label: Версия MazzaBIM
       description: Вкладка MazzaBIM в Revit, кнопка «О программе». Не удалось установить — номер написан в шапке установщика.
-      placeholder: 1.0.0
+      placeholder: 1.1.0
     validations:
       required: true
   - type: dropdown
